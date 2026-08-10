@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e4f1f9, #8ed1f7);
+            margin: 0;
+            padding: 40px;
+        }
+        .form-container {
+          background-color: #f8f7f7;
+          width: 450px;
+          margin: auto;
+          padding: 30px;
+          border-radius: 20px;
+          box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        h1 {
+          text-align: center;
+          color: #0877bd;
+        }
+        .deskripsi {
+          text-align: center;
+          color: #777;
+          margin-bottom: 25px;
+        }
+        input[type="text"], 
+        input[type="email"], 
+        input[type="password"], 
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+            border: 2px solid #d5eaf7;
+            border-radius: 8px;
+        }
+        input focus, textarea:focus {
+            border-color: #0877bd;
+            outline: none;
+        }
+        textarea {
+          height: 80px;
+        }
+        .tombol {
+          width: 100%;
+          padding: 12px;
+          background-color: #0877bd;
+          color: white;
+          border: none;
+          border-radius: 8px;
+          font-size: 16px;
+          font-weight: bold;
+          cursor: pointer;
+        }
+        .tombol:hover {
+          background-color: #005a91;
+        }
+        .syarat {
+          margin-bottom: 20px;
+        }
+       
+    </style>
+</head>
+<body>
+  <div class="form-container">
+    <h1>Formulir Pendaftaran</h1>
+    <p class="deskripsi">Silakan isi data diri dengan lengkap.</p>
+
+<form action="/daftar" method="POST">
+  <label for="nama">Name lengkap:</label>
+    <input type="text" id="nama" name="nama" required="Masukkan nama">
+    <br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+    <label for="pass">Password:</label>
+    <input type="password" id="pass" name="pass" minlength="8" required>
+    <br><br>
+    <p>Jenis Kelamin:</p>
+    <input type="radio" id="lk" name="jk" value="L"> <label for="lk">Laki-laki</label>
+    <input type="radio" id="pr" name="jk" value="P"> <label for="pr">Perempuan</label>
+    <br><br>
+    <label for="bio">Bio Singkat:</label>
+    <br>
+    <textarea id="bio" name="bio"></textarea>
+    <div class="syarat">
+      <input type="checkbox" id="setuju" name="setuju" required>
+      <label for="setuju">Setuju dengan syarat & ketentuan </label>
+    </div>
+    <button type="submit" class="tombol">Daftar</button>
+</form>
+
+  </div>
+
+</body>
+</html> 
